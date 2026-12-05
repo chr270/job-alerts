@@ -22674,5 +22674,36 @@
 "note": "",
 "first_seen": "2026-12-05",
 "last_seen": "2026-12-05"
+},
+"ft:9534410": {
+"id": "ft:9534410",
+"source": "France Travail",
+"title": "Chef de Projet Marketing Digital H/F",
+"company": "Groupe Altaïr",
+"location": "91 - Viry-Châtillon",
+"contract": "CDI",
+"salary": "",
+"remote": "",
+"published": "2026-12-05",
+"url": "https://candidat.francetravail.fr/offres/recherche/detail/9534410",
+"snippet": "Le Groupe Altaïr est un acteur majeur de la distribution et de la réparation automobile en Île-de-France, avec plus de 750 collaborateurs répartis sur plus de 40 sites. Le Groupe représente 8 marques : RENAULT, DACIA, NISSAN, ALPINE, MG MOTOR, OMODA et JAECOO, AVIS et ÉLÉPHANT BLEU.  Depuis juillet ",
+"target": "",
+"rule_score": 70,
+"keywords": [
+"Emailing",
+"SEO",
+"SEA / Ads",
+"Analytics",
+"Reporting / KPI",
+"Gestion de projet",
+"RGPD",
+"IA"
+],
+"years": 2,
+"score": 70,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-05",
+"last_seen": "2026-12-05"
 }
 }
