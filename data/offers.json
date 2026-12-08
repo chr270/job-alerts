@@ -23655,5 +23655,29 @@
 "note": "",
 "first_seen": "2026-12-08",
 "last_seen": "2026-12-08"
+},
+"wttj:MSF_591JJRM": {
+"id": "wttj:MSF_591JJRM",
+"source": "WTTJ",
+"title": "Chargé.e de Marketing Direct F/H",
+"company": "Médecins Sans Frontières",
+"location": "Paris",
+"contract": "CDD / Temporaire",
+"salary": "",
+"remote": "Télétravail partiel",
+"published": "2026-12-08",
+"url": "https://www.welcometothejungle.com/fr/companies/medecins-sans-frontieres-1/jobs/charge-e-de-marketing-direct-f-h_paris",
+"snippet": "**Expérience** : * Une expérience de 3 ans minimum en fundraising est indispensable * Formation universitaire ou Ecole de Commerce, spécialisation en marketing **Compétences** : * Connaissances des concepts et techniques de marketing et de communication appliquée à la levée de fonds. * Maîtrise de l",
+"target": "",
+"rule_score": 42,
+"keywords": [
+"Gestion de projet"
+],
+"years": 3,
+"score": 42,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-08",
+"last_seen": "2026-12-08"
 }
 }
