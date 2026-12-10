@@ -24467,5 +24467,54 @@
 "note": "",
 "first_seen": "2026-12-10",
 "last_seen": "2026-12-10"
+},
+"ft:9676622": {
+"id": "ft:9676622",
+"source": "France Travail",
+"title": "Business Analyst Salesforce Paris F-H h/f (H/F)",
+"company": "",
+"location": "92 - Boulogne-Billancourt",
+"contract": "CDI",
+"salary": "",
+"remote": "",
+"published": "2026-12-10",
+"url": "https://candidat.francetravail.fr/offres/recherche/detail/9676622",
+"snippet": "RejoignezVISEOet découvrez un monde de possibilités où nous mettonsl'Humain, le Collectif et le Challengeau cœur de tout ce que nous faisons. Qui êtes-vous ?En tant queBusiness Analyst Salesforce,vous interviendrezsur desprojets stimulantset contribuerez au développement de notrePractice Salesforce.",
+"target": "",
+"rule_score": 42,
+"keywords": [
+"Salesforce",
+"Gestion de projet"
+],
+"years": 0,
+"score": 42,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10"
+},
+"ft:9675546": {
+"id": "ft:9675546",
+"source": "France Travail",
+"title": "Préparateur de commandes e-commerce (H/F) - temps partiel",
+"company": "",
+"location": "75 - Paris",
+"contract": "CDI",
+"salary": "",
+"remote": "",
+"published": "2026-12-10",
+"url": "https://candidat.francetravail.fr/offres/recherche/detail/9675546",
+"snippet": "Marque de mode e-commerce, nous recherchons un(e) préparateur(rice) de commandes pour notre local logistique à Paris.  Le poste  - Préparer et emballer les commandes web avec soin (vêtements et accessoires)  - Imprimer les étiquettes d'expédition et déposer les colis au point d'envoi  - Réceptionner",
+"target": "",
+"rule_score": 54,
+"keywords": [
+"E-commerce"
+],
+"years": 1,
+"score": 54,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-10",
+"last_seen": "2026-12-10"
 }
 }
