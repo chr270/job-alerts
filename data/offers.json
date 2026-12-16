@@ -26656,5 +26656,29 @@
 "note": "",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-16"
+},
+"wttj:LIVES_VQkMmwN": {
+"id": "wttj:LIVES_VQkMmwN",
+"source": "WTTJ",
+"title": "Customer Growth Expert / Inside Sales Expert",
+"company": "Livestorm",
+"location": "Lyon",
+"contract": "CDI",
+"salary": "",
+"remote": "Télétravail complet",
+"published": "2026-12-16",
+"url": "https://www.welcometothejungle.com/fr/companies/livestorm/jobs/customer-growth-expert-inside-sales-expert",
+"snippet": "For this Customer Growth Expert role, we are looking for someone with the following experience: * Over 2 years of experience in the SaaS/tech industry with a focus on sales. * **Fluent, ideally native, in English (both written and spoken)** * **Fluent or native in French** * Previous experience with",
+"target": "",
+"rule_score": 34,
+"keywords": [
+"Salesforce"
+],
+"years": null,
+"score": 34,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16"
 }
 }
