@@ -26358,5 +26358,30 @@
 "note": "",
 "first_seen": "2026-12-16",
 "last_seen": "2026-12-16"
+},
+"ft:9811983": {
+"id": "ft:9811983",
+"source": "France Travail",
+"title": "Architecture Cloud Agile Product Owner (F/H/X) / L3 / Paris",
+"company": "Crédit Agricole Centre Est",
+"location": "75 - Paris",
+"contract": "CDI",
+"salary": "Annuel de 70000.0 Euros à 79000.0 Euros",
+"remote": "",
+"published": "2026-12-16",
+"url": "https://candidat.francetravail.fr/offres/recherche/detail/9811983",
+"snippet": "METALINE est une ESN spécialisée dans l'infogérance, les services managés, le Data Center et le Digital Work Place. Fondée avec l'ambition d'accompagner les entreprises dans la gestion et l'optimisation de leurs infrastructures IT, METALINE a su évoluer pour répondre aux enjeux technologiques d'aujo",
+"target": "Crédit Agricole",
+"rule_score": 33,
+"keywords": [
+"Segmentation / scénarios",
+"Gestion de projet"
+],
+"years": 0,
+"score": 33,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-16",
+"last_seen": "2026-12-16"
 }
 }
