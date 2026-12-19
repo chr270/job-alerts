@@ -27810,5 +27810,29 @@
 "note": "",
 "first_seen": "2026-12-19",
 "last_seen": "2026-12-19"
+},
+"ft:9934863": {
+"id": "ft:9934863",
+"source": "France Travail",
+"title": "Product Owner E-commerce (F/H)",
+"company": "",
+"location": "92 - Boulogne-Billancourt",
+"contract": "CDI",
+"salary": "",
+"remote": "",
+"published": "2026-12-19",
+"url": "https://candidat.francetravail.fr/offres/recherche/detail/9934863",
+"snippet": "Notre client est un Groupe multinational français, spécialisé dans la distribution de produits pharmaceutiques et médicaux sur différents continents. Le Groupe compte plus de collaborateurs dans le monde, dont environ en France. L'entreprise investit fortement dans l'amélioration continue de ses out",
+"target": "",
+"rule_score": 54,
+"keywords": [
+"E-commerce"
+],
+"years": 0,
+"score": 54,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-19",
+"last_seen": "2026-12-19"
 }
 }
