@@ -23260,7 +23260,7 @@
 "ai": null,
 "note": "",
 "first_seen": "2026-12-07",
-"last_seen": "2026-12-18"
+"last_seen": "2026-12-23"
 },
 "wttj:RC_MGqjrbg": {
 "id": "wttj:RC_MGqjrbg",
@@ -28898,6 +28898,58 @@
 ],
 "years": null,
 "score": 51,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-23"
+},
+"wttj:WW_PQrNA3k": {
+"id": "wttj:WW_PQrNA3k",
+"source": "WTTJ",
+"title": "Chef de Projet Déploiement CRM et Data (H/F)",
+"company": "Warren Walter",
+"location": "Paris",
+"contract": "CDI",
+"salary": "",
+"remote": "Télétravail complet",
+"published": "2026-12-23",
+"url": "https://www.welcometothejungle.com/fr/companies/warren-walter/jobs/chef-de-projet-deploiement-crm-et-data-h-f_paris",
+"snippet": "* Minimum 3 ans d’expérience en gestion de projets digitaux, CRM ou data. * Profil confirmé, capable de reprendre un périmètre déjà structuré et évolué. * Bonne compréhension des sujets CRM, data et APIs (expertise technique non obligatoire, mais forte appétence requise). * À l’aise avec les méthodo",
+"target": "",
+"rule_score": 59,
+"keywords": [
+"CRM",
+"Gestion de projet"
+],
+"years": 3,
+"score": 59,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-23",
+"last_seen": "2026-12-23"
+},
+"wttj:CONVE_3lkrXqj": {
+"id": "wttj:CONVE_3lkrXqj",
+"source": "WTTJ",
+"title": "Manager MarTech F/H",
+"company": "Converteo",
+"location": "Paris",
+"contract": "CDI",
+"salary": "",
+"remote": "",
+"published": "2026-11-03",
+"url": "https://www.welcometothejungle.com/fr/companies/converteo/jobs/lead-martech-f-h_paris",
+"snippet": "* De formation école d'ingénieur ou formation technique à l'Université avec une forte dominante technologique, vous justifiez d'au moins 6 à 8 ans d'expérience autour des sujets CRM, CDP ou CEP, acquise idéalement en cabinet de conseil, en agence data-marketing ou chez un intégrateur. * Leadership &",
+"target": "Converteo",
+"rule_score": 34,
+"keywords": [
+"Adobe Campaign / Braze / Data Cloud",
+"Salesforce",
+"CRM",
+"Gestion de projet"
+],
+"years": 8,
+"score": 34,
 "ai": null,
 "note": "",
 "first_seen": "2026-12-23",
