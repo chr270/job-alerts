@@ -29209,5 +29209,55 @@
 "note": "",
 "first_seen": "2026-12-24",
 "last_seen": "2026-12-24"
+},
+"wttj:EF_wm498D8": {
+"id": "wttj:EF_wm498D8",
+"source": "WTTJ",
+"title": "Consultant.e Braze Senior (H/F/X)",
+"company": "EPSILON France",
+"location": "Paris",
+"contract": "CDI",
+"salary": "",
+"remote": "Télétravail partiel",
+"published": "2026-12-24",
+"url": "https://www.welcometothejungle.com/fr/companies/epsilon/jobs/consultant-e-braze-senior-h-f-x_paris_EF_wm498D8",
+"snippet": "**Le profil que nous recherchons** - **6 ans d’expérience minimum** en développement / intégration (environnement martech/data/CRM), avec une forte orientation delivery - **2 ans d’expérience minimum sur Braze** - Solide culture architecture & intégration avec les écosystèmes CRM , Datalakes cloud, ",
+"target": "",
+"rule_score": 49,
+"keywords": [
+"Adobe Campaign / Braze / Data Cloud",
+"CRM",
+"E-commerce"
+],
+"years": 2,
+"score": 49,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-24",
+"last_seen": "2026-12-24"
+},
+"wttj:IM_KD1pYP0": {
+"id": "wttj:IM_KD1pYP0",
+"source": "WTTJ",
+"title": "Responsable marketing digital et acquisition",
+"company": "INSIDE MUSIC",
+"location": "Paris",
+"contract": "CDI",
+"salary": "",
+"remote": "",
+"published": "2026-12-24",
+"url": "https://www.welcometothejungle.com/fr/companies/electro-pose/jobs/responsable-marketing-digital-et-acquisition_paris",
+"snippet": "* Au moins 3 ans d’expérience en publicité en ligne, avec la gestion directe de budgets Meta. * À l’aise avec les chiffres, les tableurs et les tests. * Une bonne connaissance du streaming et des codes TikTok et Instagram. * Une culture musicale solide, en particulier électronique. * Un anglais cour",
+"target": "",
+"rule_score": 44,
+"keywords": [
+"IA"
+],
+"years": 3,
+"score": 44,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-24",
+"last_seen": "2026-12-24"
 }
 }
