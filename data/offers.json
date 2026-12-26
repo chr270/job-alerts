@@ -29593,5 +29593,31 @@
 "note": "",
 "first_seen": "2026-12-26",
 "last_seen": "2026-12-26"
+},
+"ft:0083987": {
+"id": "ft:0083987",
+"source": "France Travail",
+"title": "CRM Manager Luxe / Retail (F/H)",
+"company": "",
+"location": "75 - Paris",
+"contract": "CDI",
+"salary": "",
+"remote": "",
+"published": "2026-12-26",
+"url": "https://candidat.francetravail.fr/offres/recherche/detail/0083987",
+"snippet": "Notre entreprise évolue dans le secteur du retail et du digital premium à Paris et conçoit des expériences commerciales événementielles uniques en showroom et en ligne. Spécialisée dans la mise en avant de collections issues d'univers variés (mode, accessoires, produits haut de gamme), elle s'appuie",
+"target": "",
+"rule_score": 56,
+"keywords": [
+"CRM",
+"Segmentation / scénarios",
+"Reporting / KPI"
+],
+"years": 0,
+"score": 56,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-26",
+"last_seen": "2026-12-26"
 }
 }
