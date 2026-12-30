@@ -19987,17 +19987,18 @@
 "url": "https://candidat.francetravail.fr/offres/recherche/detail/9382388",
 "snippet": "Club Med a été créé en par Gilbert Trigano et Gérard Blitz. Ils ont inventé un nouveau style de vacances : les vacances tout compris dans les plus beaux endroits du monde, où les Gentils Membres (GM) peuvent se ressourcer au contact de la nature, du sport et de personnes partageant les mêmes idées, ",
 "target": "",
-"rule_score": 71,
+"rule_score": 73,
 "keywords": [
 "SEO",
 "SEA / Ads",
 "Analytics",
 "Reporting / KPI",
 "Gestion de projet",
+"IA",
 "E-commerce"
 ],
 "years": 0,
-"score": 71,
+"score": 73,
 "ai": null,
 "note": "",
 "first_seen": "2026-12-01",
@@ -24323,7 +24324,7 @@
 "ai": null,
 "note": "",
 "first_seen": "2026-12-10",
-"last_seen": "2026-12-29"
+"last_seen": "2026-12-30"
 },
 "wttj:EF_q7kma95": {
 "id": "wttj:EF_q7kma95",
@@ -30163,6 +30164,31 @@
 ],
 "years": null,
 "score": 34,
+"ai": null,
+"note": "",
+"first_seen": "2026-12-30",
+"last_seen": "2026-12-30"
+},
+"ft:0169785": {
+"id": "ft:0169785",
+"source": "France Travail",
+"title": "Consultante / Consultant CRM Siebel H/F",
+"company": "",
+"location": "92 - Issy-les-Moulineaux",
+"contract": "CDI",
+"salary": "",
+"remote": "",
+"published": "2026-12-30",
+"url": "https://candidat.francetravail.fr/offres/recherche/detail/0169785",
+"snippet": "Votre mission Maitriser les différents environnements CRM Siebel (Siebel TOOLS > BC techniques, VBC, Business Services eScript) Participer au recueil du besoin et jusqu'à la conception / modélisation. Réaliser des devis et/ou études d'impacts des évolutions applicatives formulées par le Métier Valid",
+"target": "",
+"rule_score": 65,
+"keywords": [
+"Salesforce",
+"CRM"
+],
+"years": 0,
+"score": 65,
 "ai": null,
 "note": "",
 "first_seen": "2026-12-30",
